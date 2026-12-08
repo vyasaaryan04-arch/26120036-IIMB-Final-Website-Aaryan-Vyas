@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unique Creations Jewellery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo-container">
+      <img src="logo.png" alt="Unique Creations Logo" class="small-logo">
+      <span class="logo-text">UNIQUE CREATIONS</span>
+    </a>
+
+    <nav>
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#anklets">Anklets</a></li>
+        <li><a href="#necklaces">Necklaces</a></li>
+        <li><a href="#earrings">Earrings</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="cart-button" id="openCart" type="button" aria-label="Open shopping bag">
+        Bag <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="hero-eyebrow">A LITTLE 'SOMETHING SPECIAL'</p>
+        <h1>Jewels of Elegance</h1>
+        <p>Discover timeless beauty crafted to perfection.</p>
+        <a href="#anklets" class="btn">Explore the collection</a>
+      </div>
+    </section>
+
+    <div class="catalogue-bg">
+      <section class="section about-section" id="about">
+        <p class="eyebrow">OUR STORY</p>
+        <h2 class="section-title">About Us</h2>
+        <p class="about-text">
+          At Unique Creations, jewellery is more than just an accessory. It’s a reflection of who you are, a celebration of individuality, and a way to express your personal style.
+
+Founded by two passionate and entrepreneurial women, Rashmi and Ritu, Unique Creations was born from a shared love for beautiful jewellery and a dream to create something truly special. What started as a passion has blossomed into a collection of unique, thoughtfully handcrafted pieces, each created with care, creativity, and lots of love.
+
+We believe every piece of jewellery tells a story, and we want to help you create yours. Whether you love timeless elegance or something a little different, our creations are designed to make you feel special, confident, and beautiful.
+
+So, come be a part of our journey and explore the world of Unique Creations, where every piece has a story, every detail is special, and everything is made with love, just for you.
+        </p>
+        <p class="about-text">
+          Each piece at Unique Creations tells a story of tradition reimagined, modern elegance, and timeless craftsmanship. Whether you're looking for something bold and statement-making or delicate and graceful, our collections are thoughtfully designed to resonate with your personal journey and style.
+        </p>
+      </section>
+
+      <section class="section collection-section" id="anklets">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h2 class="section-title">Anklets <span>from ₹299</span></h2>
+        <div class="gallery">
+          <article class="product-card" data-id="anklet-1" data-category="Anklets" data-price="299">
+            <div class="product-image-wrap">
+              <img src="2.jpg" alt="Anklet 1" class="product-image">
+              <p class="image-error" hidden>Image not found: 2.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Fengshui Hand Anklet</h3>
+                <p class="product-category">Anklets</p>
+              </div>
+              <span class="product-price">₹299</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="anklet-1">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="anklet-2" data-category="Anklets" data-price="299">
+            <div class="product-image-wrap">
+              <img src="3.jpg" alt="Anklet 2" class="product-image">
+              <p class="image-error" hidden>Image not found: 3.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Forever Love Anklet</h3>
+                <p class="product-category">Anklets</p>
+              </div>
+              <span class="product-price">₹299</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="anklet-2">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="anklet-3" data-category="Anklets" data-price="299">
+            <div class="product-image-wrap">
+              <img src="4.jpg" alt="Anklet 3" class="product-image">
+              <p class="image-error" hidden>Image not found: 4.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Lucky Owl Anklet</h3>
+                <p class="product-category">Anklets</p>
+              </div>
+              <span class="product-price">₹299</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="anklet-3">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="anklet-4" data-category="Anklets" data-price="299">
+            <div class="product-image-wrap">
+              <img src="5.jpg" alt="Anklet 4" class="product-image">
+              <p class="image-error" hidden>Image not found: 5.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Butterfly Anklet</h3>
+                <p class="product-category">Anklets</p>
+              </div>
+              <span class="product-price">₹299</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="anklet-4">Add to bag</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section collection-section" id="necklaces">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h2 class="section-title">Necklaces <span>from ₹999</span></h2>
+        <div class="gallery">
+          <article class="product-card" data-id="necklace-1" data-category="Necklaces" data-price="999">
+            <div class="product-image-wrap">
+              <img src="14.jpg" alt="Necklace 1" class="product-image">
+              <p class="image-error" hidden>Image not found: 14.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Semi-Precious Stone (Pink and Purple with Brass Motif)</h3>
+                <p class="product-category">Necklaces</p>
+              </div>
+              <span class="product-price">₹999</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="necklace-1">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="necklace-2" data-category="Necklaces" data-price="999">
+            <div class="product-image-wrap">
+              <img src="15.jpg" alt="Necklace 2" class="product-image">
+              <p class="image-error" hidden>Image not found: 15.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Semi-Precious Stone (Red)</h3>
+                <p class="product-category">Necklaces</p>
+              </div>
+              <span class="product-price">₹999</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="necklace-2">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="necklace-3" data-category="Necklaces" data-price="999">
+            <div class="product-image-wrap">
+              <img src="16.jpg" alt="Necklace 3" class="product-image">
+              <p class="image-error" hidden>Image not found: 16.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Semi-Precious Stone (Pearl Green with Purple Agate)</h3>
+                <p class="product-category">Necklaces</p>
+              </div>
+              <span class="product-price">₹999</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="necklace-3">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="necklace-4" data-category="Necklaces" data-price="999">
+            <div class="product-image-wrap">
+              <img src="17.jpg" alt="Necklace 4" class="product-image">
+              <p class="image-error" hidden>Image not found: 17.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Semi-Precious Stone (Pink and Purple without Brass Motif)</h3>
+                <p class="product-category">Necklaces</p>
+              </div>
+              <span class="product-price">₹999</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="necklace-4">Add to bag</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section collection-section" id="earrings">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h2 class="section-title">Earrings <span>from ₹499</span></h2>
+        <div class="gallery">
+          <article class="product-card" data-id="earring-1" data-category="Earrings" data-price="499">
+            <div class="product-image-wrap">
+              <img src="10.jpg" alt="Blue Gold-Plated (Oval)" class="product-image">
+              <p class="image-error" hidden>Image not found: 10.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Earring 1</h3>
+                <p class="product-category">Earrings</p>
+              </div>
+              <span class="product-price">₹499</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="earring-1">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="earring-2" data-category="Earrings" data-price="499">
+            <div class="product-image-wrap">
+              <img src="11.jpg" alt="Earring 2" class="product-image">
+              <p class="image-error" hidden>Image not found: 11.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Red Gold-Plated (Oval)</h3>
+                <p class="product-category">Earrings</p>
+              </div>
+              <span class="product-price">₹499</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="earring-2">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="earring-3" data-category="Earrings" data-price="499">
+            <div class="product-image-wrap">
+              <img src="12.jpg" alt="Earring 3" class="product-image">
+              <p class="image-error" hidden>Image not found: 12.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Blue Gold-Plated (Dome)</h3>
+                <p class="product-category">Earrings</p>
+              </div>
+              <span class="product-price">₹499</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="earring-3">Add to bag</button>
+          </article>
+
+          <article class="product-card" data-id="earring-4" data-category="Earrings" data-price="499">
+            <div class="product-image-wrap">
+              <img src="13.jpg" alt="Earring 4" class="product-image">
+              <p class="image-error" hidden>Image not found: 13.jpg</p>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3 class="product-name">Red Gold-Plated (Dome)</h3>
+                <p class="product-category">Earrings</p>
+              </div>
+              <span class="product-price">₹499</span>
+            </div>
+            <button class="add-to-cart" type="button" data-add="earring-4">Add to bag</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <p class="eyebrow">KIND WORDS</p>
+        <h2 class="section-title">Customer Reviews</h2>
+        <div class="reviews-container">
+          <ul class="reviews-list">
+            <li class="review">"Absolutely loved my anklet! Quality is top-notch and design is stunning. The best part? Goes with everything!" – <strong>Ashna, Mumbai</strong></li>
+            <li class="review">"The necklace exceeded my expectations. Perfect with all outfits. Beautiful craftsmanship and prompt delivery." – <strong>Rhea, Pune</strong></li>
+            <li class="review">"Earrings are so elegant, received many compliments. Will surely order again!" – <strong>Neha, Jaipur</strong></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="order" class="order-section">
+        <p class="eyebrow">MADE FOR YOU</p>
+        <h2>Found your favourite?</h2>
+        <p>We'd love to help you make it yours.</p>
+        <div class="order-buttons">
+          <a href="https://www.instagram.com/uniquecreationsmumbai" target="_blank" rel="noopener noreferrer" class="order-btn">Visit Instagram</a>
+          <a href="https://wa.me/9324296882" target="_blank" rel="noopener noreferrer" class="order-btn">Chat on WhatsApp</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Unique Creations. All rights reserved.</p>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2 id="cartTitle">Shopping Bag</h2>
+      </div>
+      <button class="cart-close" id="closeCart" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <p class="cart-note">Shipping and availability can be confirmed on WhatsApp.</p>
+      <button class="checkout-button" id="checkoutButton" type="button" disabled>Order on WhatsApp</button>
+      <button class="clear-cart-button" id="clearCart" type="button">Clear bag</button>
+      <button class="continue-button" id="continueShopping" type="button">Continue shopping</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
